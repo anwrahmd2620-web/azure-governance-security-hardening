@@ -4,6 +4,7 @@
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
 ![NIST CSF 2.0](https://img.shields.io/badge/NIST_CSF-2.0-1f6feb)
 ![Status](https://img.shields.io/badge/tested-passing-2ea44f)
+Walkthrough Link: https://www.linkedin.com/feed/update/urn:li:activity:7533301018395115520/ 
 
 > **Problem:** In the cloud, one over-privileged user or one wrong click can break production or run up a huge bill.
 > **Solution:** Three layered governance controls in Azure: **who** can act (RBAC), **what** can be deployed (Azure Policy), and **how much** can be spent (Cost Management).
