@@ -1,1 +1,0 @@
-# azure-governance-security-hardening
